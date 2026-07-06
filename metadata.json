@@ -1,0 +1,6 @@
+{
+  "name": "Pembelajaran Sejarah Daerahku",
+  "description": "Media pembelajaran sejarah daerah interaktif kelas VI yang modern, elegan, dan menarik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
